@@ -25,7 +25,7 @@
 	<meta name="twitter:creator" content="Bart van der Braak" />
 	<meta property="og:title" content={title} />
 	<meta property="og:type" content="article" />
-	<meta property="og:url" content={siteConfig.url + $page.url.pathname} />
+	<meta property="og:url" content={`https://${siteConfig.url}${$page.url.pathname}`} />
 	<meta property="og:image" content={ogImage} />
 	<meta property="og:image:alt" content={siteConfig.name} />
 	<meta property="og:image:width" content="1200" />

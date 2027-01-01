@@ -7,7 +7,10 @@ import {
 	University,
 	Church,
 	Rocket,
-	FileJson
+	FileJson,
+	Lock,
+	BrainCircuit,
+	GraduationCap
 } from 'lucide-svelte';
 import type { ComponentType } from 'svelte';
 
@@ -21,25 +24,44 @@ export type TimelineItem = {
 
 const timeline: TimelineItem[] = [
 	{
+		title: 'VP of Engineering',
+		subTitle: 'Warriorborgs 3256',
+		icon: Bot,
+		startYear: 2025
+	},
+	{
+		title: 'Cofounder & Software Lead',
+		subTitle: 'SafeLock - 2nd Place SVYEP, 3rd Place BlueOcean, 2x Diamond Semi-Finalist',
+		icon: Lock,
+		startYear: 2025
+	},
+	{
+		title: 'Team Lead & Student',
+		subTitle: 'UCSC COSMOS - Machine Learning',
+		icon: BrainCircuit,
+		startYear: 2025
+	},
+	{
+		title: 'High School Student',
+		subTitle: 'Valley Christian High School',
+		icon: GraduationCap,
+		startYear: 2023
+	},
+	{
 		title: 'Software Developer',
 		subTitle: 'Warriorborgs 3256',
 		icon: Bot,
-		startYear: 2023
+		startYear: 2023,
+		endYear: 2024
 	},
 	{
-		title: 'Team Captain',
-		subTitle: 'Delta Robotics 21463',
-		icon: Bot,
-		startYear: 2023
-	},
-	{
-		title: 'Software Lead',
+		title: 'President/Software Lead',
 		subTitle: 'Delta Robotics 21463',
 		icon: Bot,
 		startYear: 2022
 	},
 	{
-		title: 'Software Developer/Instructor/R&D',
+		title: 'Software/Electrical R&D Lead/Instructor',
 		subTitle: 'Little Sparks Robotics',
 		icon: School,
 		startYear: 2024
@@ -71,13 +93,13 @@ const timeline: TimelineItem[] = [
 		startYear: 2024
 	},
 	{
-		title: 'Teacher',
+		title: "Teacher's Assistant",
 		subTitle: 'Junior High International Space Station Program',
 		icon: Rocket,
 		startYear: 2025
 	},
 	{
-		title: 'Teacher',
+		title: "Teacher's Assistant",
 		subTitle: 'High School International Space Station Program',
 		icon: Rocket,
 		startYear: 2025

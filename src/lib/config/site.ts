@@ -8,7 +8,7 @@ export const siteConfig = {
 	ogImage: `https://${SITE_URL}/og.png`,
 	links: {
 		linkedIn: 'https://www.linkedin.com/in/ryan-abraham-b245ba300/',
-		gitHubProfile: 'https://github.com/chaoticthegreat',
+		gitHubProfile: 'https://github.com/ryanabraham1',
 		gitHubProject: 'https://github.com/bartvdbraak/hellob.art',
 		shadcnSvelte: 'https://www.shadcn-svelte.com/'
 	},

@@ -24,7 +24,7 @@
 	</Card.Header>
 	<Card.Content>
 		<div class="flex justify-between">
-			<div class="flex space-x-4 text-sm text-muted-foreground">
+			<div class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
 				{#each languages as language}
 					<div class="flex items-center">
 						<Circle class="mr-1 h-3 w-3 {language.color}" />
